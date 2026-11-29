@@ -74,6 +74,7 @@ echo Building...
     --add-data "image;image" ^
     --add-data "change.md;." ^
     --add-data "guides;guides" ^
+    --hidden-import paths_ui ^
     main.py
 if errorlevel 1 (
     echo Build failed.
